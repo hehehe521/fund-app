@@ -10,7 +10,7 @@ const isHostedWeb = typeof window !== 'undefined' && /(^|\.)tyingfund\.com$/i.te
 // 托管网页使用同源路径，兼容 tyingfund.com -> www.tyingfund.com 跳转；
 // Capacitor's localhost WebView must use the canonical host directly. The apex
 // domain redirects to www, and a cross-origin redirect makes Android fetch fail.
-export const API_BASE_URL = isDev || isHostedWeb ? '' : 'https://fundapi.he521.pp.ua'
+export const API_BASE_URL = 'https://fundapi.he521.pp.ua'
 
 // [WHAT] 天天基金 API 代理路径
 export const TIANTIAN_API_BASE = `${API_BASE_URL}/tiantian`
