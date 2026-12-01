@@ -106,7 +106,11 @@ function onTabChange(name: string | number) {
     </router-view>
 
     <!-- 底部导航栏 -->
-  
+    <van-tabbar
+      v-if="showTabbar"
+      v-model="activeTab"
+      @change="onTabChange"
+    >
       <van-tabbar-item name="holding" icon="balance-list-o">持仓</van-tabbar-item>
       <van-tabbar-item name="home" icon="home-o">自选</van-tabbar-item>
       <van-tabbar-item name="valuationWorkspace" icon="apps-o">估值网格</van-tabbar-item>
