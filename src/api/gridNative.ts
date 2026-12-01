@@ -277,9 +277,7 @@ export interface GridVolSensitivity {
   auto_cached_at?: string | null
 }
 
-const isLocalPreview = ['localhost', '127.0.0.1'].includes(window.location.hostname)
-const apiBase = import.meta.env.VITE_VALUATION_GRID_API_BASE
-  || (isLocalPreview ? 'https://www.tyingfund.com' : '')
+const apiBase = 'https://gridapi.he521.pp.ua'
 
 async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   const response = await fetch(`${apiBase}${path}`, init)
