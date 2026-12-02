@@ -2014,8 +2014,7 @@ function closeImportDialog() {
       class="holding-global-refresh"
     >
 
-    <MarketIndexBoard ref="marketIndexBoard" variant="holding" />
-
+    
     <!-- 汇总统计卡片 -->
     <div v-if="holdingStore.holdings.length > 0" class="summary-card">
       <div class="summary-total">
